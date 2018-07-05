@@ -1,4 +1,4 @@
-#Install JRE 1.8
+# Install JRE 1.8
 
 Ubuntu users can use the following commands to install JRE.
 
@@ -16,10 +16,10 @@ But if you get an error, then check your installation and try to find some bette
 
 Note. It's necessary to install Oracle JRE 8 with 64-bit version.
 
-#Installation from deb package
+# Installation from deb package
 There are two types of deb packages of waves nodes: with upstart loader and systemd loader.
 
-##Installation from Upstart deb package
+## Installation from Upstart deb package
 You should use the deb with Upstart if you have an operating system Ubuntu < 15.04.
 
 Just download latest waves deb and install it with sudo dpkg -i waves*.deb.
