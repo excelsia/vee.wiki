@@ -32,7 +32,7 @@ You can find waves app logs in /var/log/upstart/ folder like that tail -f /var/l
 
 If you want to change waves directory (for wallet, blockchain and other node files) in ubuntu packages you should change it using -J-Dwaves.directory=path in /etc/waves/application.ini. Default waves directory is /var/lib/waves-testnet/ is set in run upstart script /etc/waves-testnet/upstart.conf.
 
-##Installation from Systemd deb package
+## Installation from Systemd deb package
 You should use the deb with Systemd if you have an operating system Ubuntu >= 15.04 or latest Debian releases.
 
 Just download latest waves deb and install it with sudo dpkg -i waves*.deb.
@@ -45,7 +45,7 @@ Systemd users can find waves app logs in journald storage like that journalctl -
 
 If you want to change waves directory (for wallet, blockchain and other node files) in ubuntu packages you should change it using -J-Dwaves.directory=path in /etc/waves/application.ini. Default waves directory is /var/lib/waves-testnet/ is set in run systemd start script.
 
-#Installation for advanced users
+# Installation for advanced users
 Download latest version of waves.jar and required configuration file (for mainnet or testnet) to any folder, for example /opt/waves.
 
 Check out the configuration file, it is very important! On this depends the safety of your wallet and money.
