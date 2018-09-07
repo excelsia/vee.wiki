@@ -17,14 +17,16 @@ But if you get an error, then check your installation and try to find some bette
 Note. It's necessary to install Oracle JRE 8 with 64-bit version.
 
 # Installation from deb package
-There are two types of deb packages of waves nodes: with upstart loader and systemd loader.
+There are two types of deb packages of vee nodes: with upstart loader and system loader.
 
-## Installation from Upstart deb package
+## Installation from an Upstart deb package
 You should use the deb with Upstart if you have an operating system Ubuntu < 15.04.
 
-Just download latest waves deb and install it with sudo dpkg -i waves*.deb.
-
-Now it's time to check your waves config! It's embedded into the deb package and unpacked to /usr/share/waves/conf/waves.conf (or waves-testnet folder for testnet) and symlinked to /etc/waves/waves.conf. Please read this and edit waves config with caution.
+Just download or build latest vee deb and install it with 
+```
+sudo dpkg -i vee*.deb.
+```
+Now it's time to check your vee config! ~~It's embedded into the deb package and unpacked to /usr/share/waves/conf/waves.conf (or waves-testnet folder for testnet) and symlinked to /etc/waves/waves.conf. Please read this and edit waves config with caution.~~
 
 Upstart users can start the node with sudo service waves start (waves-testnet for testnet) and enable autoload on start with sudo service waves enable.
 
@@ -46,12 +48,14 @@ Systemd users can find waves app logs in journald storage like that journalctl -
 If you want to change waves directory (for wallet, blockchain and other node files) in ubuntu packages you should change it using -J-Dwaves.directory=path in /etc/waves/application.ini. Default waves directory is /var/lib/waves-testnet/ is set in run systemd start script.
 
 # Installation for advanced users
-Download latest version of waves.jar and required configuration file (for mainnet or testnet) to any folder, for example /opt/waves.
+Download or build latest version of `vee.jar` and required configuration file (for mainnet or testnet) to any folder, for example `/opt/vee`.
 
-Check out the configuration file, it is very important! On this depends the safety of your wallet and money.
+Check out the configuration file, it is very important!!! On this depends the safety of your wallet and money.
 
 Just open it via your favorite text editor, pour a cup of tea and read the documentation of the configuration file.
 
-Then start console, navigate to the folder with the jar file with the command cd /opt/waves and start waves node with command java -jar waves.jar waves-config.conf.
-
+Then start console, navigate to the folder with the jar file with the command cd /opt/waves and start vee node with command 
+```
+java -jar vee.jar vee-config.conf.
+```
 Now you can write a script to run every node, which you like and use it! I hope it's worth it! :)
