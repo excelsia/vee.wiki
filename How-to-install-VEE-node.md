@@ -70,9 +70,13 @@ Download or build latest version of `vee.jar` and required configuration file (f
 
 Check out the configuration file, it is very important!!! On this depends the safety of your wallet and money.
 
-Just open it via your favorite text editor, pour a cup of tea and read the documentation of the configuration file.
+Just open it via your favorite text editor, read the documentation of the configuration file.
 
-Then start console, navigate to the folder with the jar file with the command cd /opt/vee and start vee node with command 
+Then start console, navigate to the folder with the jar file with the command 
+```
+cd /opt/vee
+```
+and start vee node with command 
 ```
 java -jar vee.jar vee-config.conf
 ```
