@@ -74,6 +74,6 @@ Just open it via your favorite text editor, pour a cup of tea and read the docum
 
 Then start console, navigate to the folder with the jar file with the command cd /opt/vee and start vee node with command 
 ```
-java -jar vee.jar vee-config.conf.
+java -jar vee.jar vee-config.conf
 ```
 Now you can write a script to run every node, which you like and use it! I hope it's worth it!
