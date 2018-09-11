@@ -1,4 +1,4 @@
-# How to use VEE-cold-wallet
+# How to Use VEE-cold-wallet
 [[如何使用冷钱包]]
 ## 1. Introduction
 Our wallet is used to store VEEcoin in security. The key feature is generating and storing private key offline. With the help of a hot wallet, you can do anything that a wallet should do in a extremely secure manner. To use a cold wallet, you should prepare a standby phone with Android version no older than 4.1.
@@ -16,28 +16,28 @@ Our wallet is used to store VEEcoin in security. The key feature is generating a
 * Set number of accounts you want to generate 
 
 ## 4. Monitor Address Balance on Hot Wallet
-* log in your account on hot wallet (http://wallet.testnet.vee.money)
-* click on "monitor cold wallet", your camera would switch on 
-* choose an address that you want to monitor on your cold wallet, press the QR button, a QR code would show up
-* scan the QR code with camera of your hot wallet 
+* Log in your account on hot wallet (http://wallet.testnet.vee.money)
+* Click on "monitor cold wallet", your camera would switch on 
+* Choose an address that you want to monitor on your cold wallet, press the QR button, a QR code would show up
+* Scan the QR code with camera of your hot wallet 
 
 ## 5. Sign Transaction Offline
-* click "transfer" or "lease" on your hot wallet
-* choose a cold wallet address that you want to transfer or lease from
-* set receiver address and amount, then confirm your transaction information, a QR code would show up
-* press the scanning button on the right top of your cold wallet, scan the QR code that hot wallet has generated
-* confirm the information and press the confirm button, another QR code would show up
-* click "continue" on your hot wallet
-* use your hot wallet camera to scan the QR code on your cold wallet
+* Click "transfer" or "lease" on your hot wallet
+* Choose a cold wallet address that you want to transfer or lease from
+* Set receiver address and amount, then confirm your transaction information, a QR code would show up
+* Press the scanning button on the right top of your cold wallet, scan the QR code that hot wallet has generated
+* Confirm the information and press the confirm button, another QR code would show up
+* Click "continue" on your hot wallet
+* Use your hot wallet camera to scan the QR code on your cold wallet
 
-## 6. Backup and restore Wallet
+## 6. Backup and Restore Wallet
 ### i Backup wallet
 * Turn on "Auto Backup" in settings page to backup automatically, or press "plus" button and choose "Backup Wallet" in wallet page to backup manually
 ### ii Restore by file
 * When you reinstalled cold wallet, press "plus" button, then choose "load backup file". Input your password, and all your wallet address would show up
 ### iii Restore wallet by seed 
 * When you first install cold wallet, press "plus" button, then choose "Import seed". As "method 1", input the seed phrase (15 words) that you have memorized, set new password and number of address that you want to restore
-### iv Cold Wallet Migration Between Devices
+### iv Cold wallet migration between devices
 * Press "Export Seed" in setting on your old device, a QR code that contains information of seed would show up. Press "plus" button on your new device, choose choose "Import seed". As "method 2", press scanning button, scan the QR code on your old device. Finally, set new password and number of address that you want to restore
  
  
