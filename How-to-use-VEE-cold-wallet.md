@@ -3,9 +3,9 @@
 Our wallet is used to store VEEcoin in security. The key feature is generating and storing private key offline. With the help of a hot wallet, you can do anything that a wallet should do in a extremely secure manner. To use a cold wallet, you should prepare a standby phone with Android version no older than 4.1.
 
 ## 2. Installation
-* step 1 Download .apk from [http://github.com/excelsia/VEE-Android-Client/raw/master/VEE%20Cold%20Wallet.apk](http://github.com/excelsia/VEE-Android-Client/raw/master/VEE%20Cold%20Wallet.apk) ，or compile yourself from excelsia/vee-cold-wallet-android 
-* step 2 Install on your android phone （tablets are not optimized)
-* step 3 Keep your phone from internet via **switch off your wifi, bluetooch and cellular from now on and never switch them on forever**.
+* Download .apk from [http://github.com/excelsia/VEE-Android-Client/raw/master/VEE%20Cold%20Wallet.apk](http://github.com/excelsia/VEE-Android-Client/raw/master/VEE%20Cold%20Wallet.apk) ，or compile yourself from excelsia/vee-cold-wallet-android 
+* Install on your android phone （tablets are not optimized)
+* Keep your phone from internet via **switch off your wifi, bluetooch and cellular from now on and never switch them on forever**.
 
 ## 3. Generate Address
 * step 1 Press on the "plus" button on the right-bottom of your screen
@@ -15,19 +15,19 @@ Our wallet is used to store VEEcoin in security. The key feature is generating a
 * step 5 Set number of accounts you want to generate 
 
 ## 4. Monitor Address Balance on Hot Wallet
-* step 1 log in your account on hot wallet (http://wallet.testnet.vee.money)
-* step 2 click on "monitor cold wallet", your camera would switch on 
-* step 3 choose an address that you want to monitor on your cold wallet, press the QR button, a QR code would show up
-* step 4 scan the QR code with camera of your hot wallet 
+* log in your account on hot wallet (http://wallet.testnet.vee.money)
+* click on "monitor cold wallet", your camera would switch on 
+* choose an address that you want to monitor on your cold wallet, press the QR button, a QR code would show up
+* scan the QR code with camera of your hot wallet 
 
 ## 5. Sign Transaction Offline
-* step 1 click on "transfer" or "lease" on your hot wallet
-* step 2 choose a cold wallet address that you want to transfer out or lease out
-* step 3 set receiver address and amount, then confirm your transaction information, a QR code would show up
-* step 4 press the scanning button on the right top of your cold wallet, scan the QR code that hot wallet has generated
-* step 5 confirm the information and press the confirm button, another QR code would show up
-* step 6 click on continue on your hot wallet
-* step 7 use your hot wallet camera to scan the QR code on your cold wallet
+* click on "transfer" or "lease" on your hot wallet
+* choose a cold wallet address that you want to transfer out or lease out
+* set receiver address and amount, then confirm your transaction information, a QR code would show up
+* press the scanning button on the right top of your cold wallet, scan the QR code that hot wallet has generated
+* confirm the information and press the confirm button, another QR code would show up
+* click on continue on your hot wallet
+* use your hot wallet camera to scan the QR code on your cold wallet
 
 ## 6. Backup and restore Wallet
 * 1) Backup wallet
