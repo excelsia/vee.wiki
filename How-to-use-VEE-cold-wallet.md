@@ -8,11 +8,11 @@ Our wallet is used to store VEEcoin in security. The key feature is generating a
 * Keep your phone from internet via **switch off your wifi, bluetooch and cellular from now on and never switch them on forever**.
 
 ## 3. Generate Address
-* step 1 Press on the "plus" button on the right-bottom of your screen
-* step 2 Press on "generate seed", 15 words (called seed phrase) will show up. **Please memorize them in order** then confirm, or copy them and paste to your notes, but **keep it in safe** otherwise your wallet is danger
-* step 3 Verify your seed phrase
-* step 4 Set your password, which is used to encrypt your local wallet (both software and file stored)
-* step 5 Set number of accounts you want to generate 
+* Press on the "plus" button on the right-bottom of your screen
+* Press on "generate seed", 15 words (called seed phrase) will show up. **Please memorize them in order** then confirm, or copy them and paste to your notes, but **keep it in safe** otherwise your wallet is danger
+* Verify your seed phrase
+* Set your password, which is used to encrypt your local wallet (both software and file stored)
+* Set number of accounts you want to generate 
 
 ## 4. Monitor Address Balance on Hot Wallet
 * log in your account on hot wallet (http://wallet.testnet.vee.money)
