@@ -12,11 +12,11 @@
 * [How to use VEE Client (English)](https://github.com/excelsia/vee/wiki/How-to-use-VEE-Client)
 * [如何使用VEE钱包客户端 (中文)](https://github.com/excelsia/vee/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8VEE%E9%92%B1%E5%8C%85%E5%AE%A2%E6%88%B7%E7%AB%AF)
 
-## VEE Mobile Applications
+## Mobile Applications
 * [VEE Cold Wallet](https://github.com/excelsia/vee-cold-android)
 * [[How to use VEE cold wallet]]
 
-## VEE Tools
+## Other Tools
 * [Wallet Generator (Scala)](https://github.com/excelsia/wallet-generator)
 * [Python Tools](https://github.com/excelsia/pyvee)
 
