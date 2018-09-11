@@ -21,17 +21,17 @@ Our wallet is used to store VEEcoin in security. The key feature is generating a
 * scan the QR code with camera of your hot wallet 
 
 ## 5. Sign Transaction Offline
-* click on "transfer" or "lease" on your hot wallet
-* choose a cold wallet address that you want to transfer out or lease out
+* click "transfer" or "lease" on your hot wallet
+* choose a cold wallet address that you want to transfer or lease from
 * set receiver address and amount, then confirm your transaction information, a QR code would show up
 * press the scanning button on the right top of your cold wallet, scan the QR code that hot wallet has generated
 * confirm the information and press the confirm button, another QR code would show up
-* click on continue on your hot wallet
+* click "continue" on your hot wallet
 * use your hot wallet camera to scan the QR code on your cold wallet
 
 ## 6. Backup and restore Wallet
 ### i Backup wallet
-* Auto backup, turn on "Auto Backup" in settings, or press "plus" button and choose "Backup Wallet" manually
+* Turn on "Auto Backup" in settings page to backup automatically, or press "plus" button and choose "Backup Wallet" in wallet page to backup manually
 ### ii Restore by file
 * When you reinstalled cold wallet, press "plus" button, then choose "load backup file". Input your password, and all your wallet address would show up
 ### iii Restore wallet by seed 
