@@ -1,5 +1,6 @@
 # Introduction
 * [[VEE White Paper]]
+* [[VEE Official Resources]]
 
 # VEE How To
 * [[How to install VEE Node]]
