@@ -15,6 +15,7 @@
 ## Mobile Applications
 * [VEE Cold Wallet](https://github.com/excelsia/vee-cold-android)
 * [[How to use VEE cold wallet]]
+* [如何使用冷钱包 (中文)](https://github.com/excelsia/vee/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8%E5%86%B7%E9%92%B1%E5%8C%85)
 
 ## Other Tools
 * [Wallet Generator (Scala)](https://github.com/excelsia/wallet-generator)
