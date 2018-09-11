@@ -4,3 +4,4 @@
 * [Open Source Code in GitHub](https://github.com/excelsia)
 * [Official Facebook](https://www.facebook.com/veecoinexcelsia/)
 * [Official Twitter](https://twitter.com/VEE_Coin)
+* [Official News](https://medium.com/@VEEBlockchain)
