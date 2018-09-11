@@ -30,8 +30,8 @@ Our wallet is used to store VEEcoin in security. The key feature is generating a
 * use your hot wallet camera to scan the QR code on your cold wallet
 
 ## 6. Backup and restore Wallet
-* Backup wallet
-Either turn on "Auto Backup" in settings, or press "plus" button and choose "Backup Wallet" manually
+*1.  Backup wallet
+Auto backup, turn on "Auto Backup" in settings, or press "plus" button and choose "Backup Wallet" manually
 * Restore by file
 When you reinstalled cold wallet, press "plus" button, then choose "load backup file". Input your password, and all your wallet address would show up
 * Restore wallet by seed 
