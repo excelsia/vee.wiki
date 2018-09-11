@@ -31,7 +31,7 @@ Our wallet is used to store VEEcoin in security. The key feature is generating a
 
 ## 6. Backup and restore Wallet
 * Backup wallet
-You can either turn on "Auto Backup" in settings, or press "plus" button and choose "Backup Wallet" manually
+Either turn on "Auto Backup" in settings, or press "plus" button and choose "Backup Wallet" manually
 * Restore by file
 When you reinstalled cold wallet, press "plus" button, then choose "load backup file". Input your password, and all your wallet address would show up
 * Restore wallet by seed 
