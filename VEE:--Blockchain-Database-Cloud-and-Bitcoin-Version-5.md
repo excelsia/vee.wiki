@@ -1,5 +1,5 @@
 
-www.vee.money
+www.vee.tech
 
 # Goal
 * Cloud computing platform that allows efficient creation of new blockchains and lowers cost for Blockchain application development.
