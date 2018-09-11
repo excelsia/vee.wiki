@@ -31,13 +31,13 @@ Our wallet is used to store VEEcoin in security. The key feature is generating a
 
 ## 6. Backup and restore Wallet
 ### i Backup wallet
-Auto backup, turn on "Auto Backup" in settings, or press "plus" button and choose "Backup Wallet" manually
+* Auto backup, turn on "Auto Backup" in settings, or press "plus" button and choose "Backup Wallet" manually
 ### ii Restore by file
-When you reinstalled cold wallet, press "plus" button, then choose "load backup file". Input your password, and all your wallet address would show up
+* When you reinstalled cold wallet, press "plus" button, then choose "load backup file". Input your password, and all your wallet address would show up
 ### iii Restore wallet by seed 
-When you first install cold wallet, press "plus" button, then choose "restore from seed". As method 1, input the seed phrase (15 words) that you have memorized, set new password and number of address that you want to restore
+* When you first install cold wallet, press "plus" button, then choose "restore from seed". As method 1, input the seed phrase (15 words) that you have memorized, set new password and number of address that you want to restore
 ### iv Cold Wallet Migration Between Devices
-Press "Export Seed" in setting on your old device, a QR code that contains information of seed would show up. Press "plus" button on your new device, choose choose "restore from seed". As method 2, press scanning button, scan the QR code on your old device. Finally, set new password and number of address that you want to restore
+* Press "Export Seed" in setting on your old device, a QR code that contains information of seed would show up. Press "plus" button on your new device, choose choose "restore from seed". As method 2, press scanning button, scan the QR code on your old device. Finally, set new password and number of address that you want to restore
  
  
 
