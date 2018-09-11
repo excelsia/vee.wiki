@@ -1,4 +1,5 @@
 # How to use VEE-Client
+[[如何使用VEE钱包客户端]]
 
 ## 1. Introduction
 
