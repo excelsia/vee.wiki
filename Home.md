@@ -19,7 +19,6 @@
 
 ## Other Tools
 * [Wallet Generator (Scala)](https://github.com/excelsia/wallet-generator)
-* [Python Tools](https://github.com/excelsia/pyvee)
 
 Entropy is crucial to the security of your seed/keys:
 
