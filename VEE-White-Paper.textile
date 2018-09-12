@@ -1,1 +1,7 @@
 "VEE: Blockchain Database and Apps Platform":https://vee.tech/static/admin/files/20180906/4a758df2d1ee09f810477918f2bb809f.pdf
+
+<object data="https://vee.tech/static/admin/files/20180906/4a758df2d1ee09f810477918f2bb809f.pdf" width="700px" height="700px">
+    <embed src="https://vee.tech/static/admin/files/20180906/4a758df2d1ee09f810477918f2bb809f.pdf">
+        <p>This browser does not support PDFs. Please download the PDF to view it: <a href="https://vee.tech/static/admin/files/20180906/4a758df2d1ee09f810477918f2bb809f.pdf">VEE: Blockchain Database and Apps Platform</a>.</p>
+    </embed>
+</object>
