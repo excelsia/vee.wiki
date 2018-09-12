@@ -40,7 +40,7 @@ Upstart users can start the node with sudo service vee-testnet start and enable 
 
 You can find vee app logs in /var/log/upstart/ folder like that tail -f /var/log/upstart/vee-testnet.log.
 
-If you want to change vee directory (for wallet, blockchain and other node files) in ubuntu packages you should change it using -J-Dvee.directory=path in /etc/vee-core/application.ini. Default vee directory is /var/lib/vee-core-testnet/ is set in run upstart script /etc/vee-core-testnet/upstart.conf.
+If you want to change vee directory (for wallet, blockchain and other node files) in ubuntu packages you should change it using -J-Dvee.directory=path in /etc/vee-core-testnet/application.ini. Default vee directory is /var/lib/vee-core-testnet/ is set in run upstart script /etc/vee-core-testnet/upstart.conf.
 
 ## Installation from Systemd deb package
 You should use the deb with Systemd if you have an operating system **Ubuntu >= 15.04** or **latest Debian releases**.
@@ -50,7 +50,7 @@ Just download latest vee deb and install it with
 sudo dpkg -i vee*.deb.
 ```
 
-Now it's time to check your vee config! It's embedded into the deb package and unpacked to /usr/share/vee-core-testnet/conf/vee.conf and symlinked to /etc/vee-core/vee.conf. Please read [this](https://github.com/excelsia/vee/wiki/VEE-Testnet-Node-Configuration-File) and edit vee config with caution.
+Now it's time to check your vee config! It's embedded into the deb package and unpacked to /usr/share/vee-core-testnet/conf/vee.conf and symlinked to /etc/vee-core-testnet/vee.conf. Please read [this](https://github.com/excelsia/vee/wiki/VEE-Testnet-Node-Configuration-File) and edit vee config with caution.
 
 Systemd users can start the node with 
 ```
@@ -63,7 +63,7 @@ sudo systemctl enable vee.service
 
 Systemd users can find vee app logs in journald storage like that journalctl -u vee.service -f. You can read about journald tips here.
 
-If you want to change vee directory (for wallet, blockchain and other node files) in ubuntu packages you should change it using -J-Dvee.directory=path in /etc/vee-core/application.ini. Default vee directory is /var/lib/vee-core-testnet/ is set in run systemd start script.
+If you want to change vee directory (for wallet, blockchain and other node files) in ubuntu packages you should change it using -J-Dvee.directory=path in /etc/vee-core-testnet/application.ini. Default vee directory is /var/lib/vee-core-testnet/ is set in run systemd start script.
 
 # Installation for advanced users
 Download or build latest version of `vee.jar` and required configuration file for testnet to any folder, for example `/opt/vee`.
