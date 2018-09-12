@@ -5,7 +5,7 @@
 # VEE Applications
 ## VEE Full Node
 * [VEE Full Node](https://github.com/excelsia/vee)
-* [[How to install VEE Node]]
+* [[How to install VEE testnet Node]]
 * [[VEE Testnet Node Configuration File]]
 
 ## VEE Client
