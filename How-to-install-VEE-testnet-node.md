@@ -32,7 +32,7 @@ You should use the deb with Upstart if you have an operating system **Ubuntu < 1
 
 Just download or build latest vee deb and install it with 
 ```
-sudo dpkg -i vee*.deb.
+sudo dpkg -i vee*.deb
 ```
 Now it's time to check your vee config! 
 
@@ -47,7 +47,7 @@ You should use the deb with Systemd if you have an operating system **Ubuntu >= 
 
 Just download latest vee deb and install it with 
 ```
-sudo dpkg -i vee*.deb.
+sudo dpkg -i vee*.deb
 ```
 
 Now it's time to check your vee config! It's embedded into the deb package and unpacked to /usr/share/vee-core-testnet/conf/vee.conf and symlinked to /etc/vee-core-testnet/vee.conf. Please read [this](https://github.com/excelsia/vee/wiki/VEE-Testnet-Node-Configuration-File) and edit vee config with caution.
