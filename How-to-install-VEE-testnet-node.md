@@ -54,11 +54,11 @@ Now it's time to check your vee config! It's embedded into the deb package and u
 
 Systemd users can start the node with 
 ```
-sudo systemctl start vee-testnet.service 
+sudo systemctl start vee-core-testnet.service 
 ```
  and enable autoload on start with 
 ```
-sudo systemctl enable vee.service
+sudo systemctl enable vee-core-testnet.service
 ```
 
 Systemd users can find vee app logs in journald storage like that journalctl -u vee.service -f. You can read about journald tips here.
