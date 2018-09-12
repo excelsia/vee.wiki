@@ -6,6 +6,7 @@
 ## VEE Full Node
 * [VEE Full Node](https://github.com/excelsia/vee)
 * [[How to install VEE Node]]
+* [[VEE Testnet Node Configuration File]]
 
 ## VEE Client
 * [VEE Client](https://github.com/excelsia/vee-wallet-gui)
