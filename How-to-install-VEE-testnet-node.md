@@ -66,7 +66,7 @@ Systemd users can find vee app logs in journald storage like that journalctl -u 
 If you want to change vee directory (for wallet, blockchain and other node files) in ubuntu packages you should change it using -J-Dvee.directory=path in /etc/vee-core/application.ini. Default vee directory is /var/lib/vee-core-testnet/ is set in run systemd start script.
 
 # Installation for advanced users
-Download or build latest version of `vee.jar` and required configuration file (for mainnet or testnet) to any folder, for example `/opt/vee`.
+Download or build latest version of `vee.jar` and required configuration file for testnet to any folder, for example `/opt/vee`.
 
 Check out the configuration file, it is very important!!! On this depends the safety of your wallet and money.
 
