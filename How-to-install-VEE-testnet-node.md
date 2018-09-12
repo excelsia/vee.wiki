@@ -36,7 +36,7 @@ sudo dpkg -i vee*.deb.
 ```
 Now it's time to check your vee config! 
 
-Upstart users can start the node with sudo service vee start (vee-testnet for testnet) and enable autoload on start with sudo service vee enable.
+Upstart users can start the node with sudo service vee-testnet start and enable autoload on start with sudo service vee enable.
 
 You can find vee app logs in /var/log/upstart/ folder like that tail -f /var/log/upstart/vee-testnet.log.
 
@@ -50,11 +50,11 @@ Just download latest vee deb and install it with
 sudo dpkg -i vee*.deb.
 ```
 
-Now it's time to check your vee config! It's embedded into the deb package and unpacked to /usr/share/vee-core/conf/vee.conf (or vee-core-testnet folder for testnet) and symlinked to /etc/vee-core/vee.conf. Please read [this](https://github.com/excelsia/vee/wiki/VEE-Testnet-Node-Configuration-File) and edit vee config with caution.
+Now it's time to check your vee config! It's embedded into the deb package and unpacked to /usr/share/vee-core-testnet/conf/vee.conf and symlinked to /etc/vee-core/vee.conf. Please read [this](https://github.com/excelsia/vee/wiki/VEE-Testnet-Node-Configuration-File) and edit vee config with caution.
 
 Systemd users can start the node with 
 ```
-sudo systemctl start vee.service  # vee-testnet for testnet
+sudo systemctl start vee-testnet.service 
 ```
  and enable autoload on start with 
 ```
