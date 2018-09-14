@@ -1,5 +1,5 @@
 * [VEE Official Website](http://www.vee.tech)
-* [VEE Online Testnet Wallet](http://wallettestnet.vee.tech)
+* [VEE Online Testnet Wallet](https://wallettestnet.vee.tech)
 * [VEE Cold Wallet](http://github.com/excelsia/VEE-Android-Client/raw/master/VEE%20Cold%20Wallet.apk)
 * [Open Source Code in GitHub](https://github.com/excelsia)
 * [Official Facebook](https://www.facebook.com/veecoinexcelsia/)
