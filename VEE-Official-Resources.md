@@ -5,3 +5,4 @@
 * [Official Facebook](https://www.facebook.com/veecoinexcelsia/)
 * [Official Twitter](https://twitter.com/VEE_Coin)
 * [Official News](https://medium.com/@VEEBlockchain)
+* [Official Reddit](https://www.reddit.com/user/VEE_tech_VVV)
