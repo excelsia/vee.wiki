@@ -4,7 +4,10 @@
 Our wallet is used to store VEEcoin in security. The key feature is generating and storing private key offline. With the help of a hot wallet, you can do anything that a wallet should do in a extremely secure manner. To use a cold wallet, you should prepare a standby phone with Android version no older than 4.1.
 
 ## 2. Installation
-* Download .apk from [http://github.com/excelsia/VEE-Android-Client/raw/master/vee-cold-android-0.1.0.testnet.apk](http://github.com/excelsia/VEE-Android-Client/raw/master/vee-cold-android-0.1.0.testnet.apk) (For Testnet only)，or compile yourself from excelsia/vee-cold-wallet-android 
+* Download .apk from 
+[http://github.com/excelsia/VEE-Android-Client/raw/master/vee-cold-android-0.1.0.testnet.apk](http://github.com/excelsia/VEE-Android-Client/raw/master/vee-cold-android-0.1.0.testnet.apk) (For Testnet only)，
+[http://github.com/excelsia/VEE-Android-Client/raw/master/vee-cold-android-0.1.0.apk](http://github.com/excelsia/VEE-Android-Client/raw/master/vee-cold-android-0.1.0.apk) (For Mainnet only)，
+or compile yourself from excelsia/vee-cold-wallet-android 
 * Install on your android phone （tablets are not optimized)
 * Keep your phone from internet via **switch off your wifi, bluetooch and cellular from now on and never switch them on forever**.
 
@@ -16,7 +19,9 @@ Our wallet is used to store VEEcoin in security. The key feature is generating a
 * Set number of accounts you want to generate 
 
 ## 4. Monitor Address Balance on Hot Wallet
-* Log in your account on hot wallet (https://wallettestnet.vee.tech)
+* Log in your account on hot wallet 
+(https://wallettestnet.vee.tech) (For Testnet),
+(https://wallet.vee.tech) (For Mainnet)
 * Click on "monitor cold wallet", your camera would switch on 
 * Choose an address that you want to monitor on your cold wallet, press the QR button, a QR code would show up
 * Scan the QR code with camera of your hot wallet 
