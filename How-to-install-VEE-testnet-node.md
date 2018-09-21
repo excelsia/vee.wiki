@@ -55,7 +55,7 @@ You can find vee app logs in /var/log/upstart/ folder like that
 tail -f /var/log/upstart/vee-testnet.log
 ```
 
-Default vee directory (for wallet, blockchain and other node files) is /var/lib/vee-testnet/.vee/. If you want to change vee directory, you should change **directory** in /etc/vee-testnet/vee.conf.
+Default vee directory (for wallet, blockchain and other node files) is `/var/lib/vee-testnet/.vee/`. If you want to change vee directory, you should change **directory** in `/etc/vee-testnet/vee.conf`.
 
 ```
 sudo vi /etc/vee-testnet/vee.conf
