@@ -1,3 +1,5 @@
+This page is for testnet. To install mainnet node, please go to [[How to install VEE mainnet Node]]
+
 # Install JRE 1.8
 
 Ubuntu users can use the following commands to install JRE.
