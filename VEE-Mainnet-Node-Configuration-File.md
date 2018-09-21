@@ -16,7 +16,7 @@ Parameter `black-list-residence-time` could be used to set the period of time fo
 
 Parameter `connection-timeout` could be used to change the network communication timeout.
 
-Parameter `port` could be your own port number, the default port number is `9921`
+Parameter `port` could be your own port number, the default port number follow the testnet port `9923`, in mainnet case, we prefer to set the port equal to `9921`
 
 ## Wallet Setting
 
