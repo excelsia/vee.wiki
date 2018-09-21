@@ -1,4 +1,4 @@
-This wiki is for mainnet. To install testnet, please go to [[How to install VEE testnet Node]] 
+This page is for mainnet. To install testnet node, please go to [[How to install VEE testnet Node]] 
 
 # Install JRE 1.8
 
