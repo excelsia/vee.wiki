@@ -9,7 +9,7 @@ Once you meet the prerequisites, you are able to contend for a minting slot. Che
 # Wallet and reward settings
 To make your VVV secure, we recommend you set your account to be a `cold minting` status.
 * Store your huge amount of VVV in your cold wallet and lease money to the account that you are going to contend a minting slot
-* Set the reward address to be your cold wallet address (refer to `Minter settings` at [VEE Testnet Node Configuration File](https://github.com/excelsia/vee/wiki/VEE-Testnet-Node-Configuration-File))
+* Set the reward address to be your cold wallet address (refer to `Minter settings` at [VEE Testnet Node Configuration File](https://github.com/excelsia/vee/wiki/VEE-Testnet-Node-Configuration-File), [VEE Mainnet Node Configuration File](https://github.com/excelsia/vee/wiki/VEE-Mainnet-Node-Configuration-File))
 # API settings
-We strongly recommend you setup a standby node and disable API of your minter (refer to REST API settings at [VEE Testnet Node Configuration File](https://github.com/excelsia/vee/wiki/VEE-Testnet-Node-Configuration-File))
+We strongly recommend you setup a standby node and disable API of your minter (refer to REST API settings at [VEE Testnet Node Configuration File](https://github.com/excelsia/vee/wiki/VEE-Testnet-Node-Configuration-File), [VEE Mainnet Node Configuration File](https://github.com/excelsia/vee/wiki/VEE-Mainnet-Node-Configuration-File))
 
