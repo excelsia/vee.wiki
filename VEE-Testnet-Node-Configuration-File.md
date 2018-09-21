@@ -16,6 +16,8 @@ Parameter `black-list-residence-time` could be used to set the period of time fo
 
 Parameter `connection-timeout` could be used to change the network communication timeout.
 
+Parameter `port` could be your own port number, the default port number is `9923`
+
 ## Wallet Setting
 
 In `wallet` section you can configure wallet built in VEE node.
@@ -44,5 +46,7 @@ In section rest-api you can set the node’s REST API parameters.
 Use `enable` parameter to activate or deactivate REST API.
 
 Parameter `bind-address` could be used to select network interface on which REST API will accept incoming connections.
+
+Parameter `port` could be your own port number, the default port number is `9922`
 
 Parameter `api-key-hash` is the hash code of your api key
