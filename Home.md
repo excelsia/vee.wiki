@@ -14,6 +14,8 @@
 ### Mainnet installation and configuration
 * [[How to install VEE mainnet Node]]
 * [[VEE Mainnet Node Configuration File]]
+### Supernodes deployment
+* [[How to Deploy Supernodes in VEE Blockchain]]
 
 
 ## VEE Client
