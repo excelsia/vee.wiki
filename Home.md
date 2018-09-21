@@ -5,16 +5,16 @@
 
 # VEE Applications
 ## VEE Full Node
-### Source code and release
+### Source Code and Release
 * [VEE Full Node](https://github.com/excelsia/vee)
 * [VEE Release](https://github.com/excelsia/vee/releases)
-### Testnet installation and configuration
+### Testnet Installation and Configuration
 * [[How to Install VEE Testnet Node]]
 * [[VEE Testnet Node Configuration File]]
-### Mainnet installation and configuration
+### Mainnet Installation and Configuration
 * [[How to Install VEE Mainnet Node]]
 * [[VEE Mainnet Node Configuration File]]
-### Supernodes deployment
+### Supernodes Deployment
 * [[How to Deploy Supernodes in VEE Blockchain]]
 
 
