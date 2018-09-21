@@ -4,9 +4,16 @@
 
 # VEE Applications
 ## VEE Full Node
+### Source code and release
 * [VEE Full Node](https://github.com/excelsia/vee)
+* [VEE Release](https://github.com/excelsia/vee/releases)
+### Testnet installation and configuration
 * [[How to install VEE testnet Node]]
 * [[VEE Testnet Node Configuration File]]
+### Mainnet installation and configuration
+* [[How to install VEE mainnet Node]]
+* [[VEE Mainnet Node Configuration File]]
+
 
 ## VEE Client
 * [VEE Client](https://github.com/excelsia/vee-wallet-gui)
