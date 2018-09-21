@@ -45,12 +45,12 @@ sudo service vee-testnet start
 and enable autoload on start with 
 
 ```
-sudo service vee-testnet enable.
+sudo update-rc.d vee-testnet defaults
 ```
 You can find vee app logs in /var/log/upstart/ folder like that 
 
 ```
-tail -f /var/log/upstart/vee-testnet.log.
+tail -f /var/log/upstart/vee-testnet.log
 ```
 
 Default vee directory (for wallet, blockchain and other node files) is /var/lib/vee-testnet/.vee/. If you want to change vee directory, you should change **directory** in /etc/vee-testnet/vee.conf.
