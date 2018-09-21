@@ -45,4 +45,4 @@ Use `enable` parameter to activate or deactivate REST API.
 
 Parameter `bind-address` could be used to select network interface on which REST API will accept incoming connections.
 
-Parameter `api-key-hash` is the hash code of your api key, the default api key is `veetest2018`
+Parameter `api-key-hash` is the hash code of your api key
