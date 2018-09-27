@@ -15,7 +15,7 @@ Besides sending and receiving coins, you can lease coins to another person, you 
 * input your username 
 * drag  the slidebar to choose your address number
 * input your password and confirm
-* click "Register" and you have created a new account
+* click "Register" and you have created a new account（**Notice:** Account information is only saved in the current browser, which means that if you still want to use your existing account when you change your computer or change your browser login, you must restore and reset your username and password with the old account's seed phrase.）
 
 ### ii Save backup phrase
 
