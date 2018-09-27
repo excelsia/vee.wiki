@@ -19,6 +19,7 @@ or compile yourself from excelsia/vee-cold-wallet-android
 * Set number of accounts you want to generate 
 
 ## 4. Monitor Address Balance on Hot Wallet
+* Have a hot wallet account (not related to a cold wallet and needs to be generated separately)
 * Log in your account on hot wallet 
 (https://wallettestnet.vee.tech) (For Testnet),
 (https://wallet.vee.tech) (For Mainnet)
