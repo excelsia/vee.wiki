@@ -121,11 +121,11 @@ vee {
 #### Some key points of configuration
 * The **directory** should be set to your own path.
 
-* You could check **known-peers** via VEE explorer. Some known-peers for current reference:
+* It is better to choose more than 3 peers to fill the **known-peers** field. You could check known-peers via VEE explorer. Some known-peers for current reference:
 
 	```
 	# For TestNet
-	known-peers = ["18.179.34.202:9923"]
+	known-peers = ["18.179.34.202:9923", "13.250.53.12:9922", "18.188.219.229:9922"]
 	# For MainNet
 	known-peers = ["18.221.212.99:9921"] 
 	```
