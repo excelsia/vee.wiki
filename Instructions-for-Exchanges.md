@@ -314,22 +314,40 @@ For security cosideration, the private key will not be shown in geranal account 
 [{u'status': u'Success', u'fee': 10000000, u'timestamp': 1538059747188733952, u'feeCharged': 10000000, u'feeScale': 100, u'amount': 100000000, u'attachment': u'', u'type': 2, u'proofs': [{u'publicKey': u'B2Khd89jtnpuzGdnyGRcnKycZMBCo6PsotFcWWi1wMDV', u'proofType': u'Curve25519', u'signature': u'4ZR6FW68YbwPUnxt18hx4df7Nrdx5th3YruHR672JGw3U4simXgXGSNvxodDV8q7H4cm4XwZCkGDF9ic1aPiExMh'}], u'recipient': u'AU18gPQDnhG3PqmdzLjUyRTM3t8bbffGPo8', u'id': u'ABgT8xs3EtR9spKopMdSmsdCE5pZRoZEqdnKX3nmD9fv'}, {u'status': u'Success', u'fee': 10000000, u'timestamp': 1536663958559000000, u'feeCharged': 10000000, u'feeScale': 100, u'amount': 210000000000000, u'attachment': u'', u'type': 2, u'proofs': [{u'publicKey': u'B2Khd89jtnpuzGdnyGRcnKycZMBCo6PsotFcWWi1wMDV', u'proofType': u'Curve25519', u'signature': u'4VkfFztUQUPBTcKWBLrwcPfSgtHnAuHYYyWSMfVAu2Z1WZyWE2i5VPBghCkJCJCacqHjALKHr8qRGD9PW6WTBZU'}], u'recipient': u'AU7nJLcT1mThXGTT1KDkoAtfPzc82Sgay1V', u'id': u'Mv2WZyurYtKAMhdFazvPZy2Nt8NapmHuwvAR8KKrbog'}]
 ```
 
+To exit the Python console, press `Ctrl + D` or type "exit()"
+```python
+>>> exit()
+```
+
 #### Sample Code
 
 ```python
 import pyvee as pv
 from pyvee import Address
 
-ts_chain = pv.testnet_chain()
-height = ts_chain.height()
-print("The current block height of the chain: {}".format(height))
+if __name__ == "__main__":
+	# set chain
+	ts_chain = pv.testnet_chain()
+	# get block height
+	height = ts_chain.height()
+	print("The current block height of the chain: {}".format(height))
+	# retrieve account by private key
+	private_key = "XXXXXXXXX"
+	my_address = Address(chain=ts_chain, private_key=private_key)
+	# create recipient with address
+	recipient_address = "XXXXXXXXXXXXXXXXXX"
+	recipient = Address(chain=ts_chain, address=recipient_address)
+	# send payment (100000000 = 1 VEE)
+	resp = my_address.send_payment(recipient, amount=100000000)
+	print("Do payment transaction")
+	print("Payment TX result: {}".format(resp))
+	# check payment history
+	history = my_address.get_tx_history(10)
+	print("Payment history: {}".format(history))
+```
 
-private_key = "XXXXXXXXX"
-my_address = Address(chain=ts_chain, private_key=private_key)
-recipient = Address(chain=ts_chain)
-resp = my_address.send_payment(recipient, amount=100000000)
-print("Do payment transaction")
-print("Payment TX result: {}".format(resp))
-history = my_address.get_tx_history(10)
-print("Payment history: {}".format(history))
+To run it, save above python script to your disk, for example, "sample.py". Finally, execute the command
+
+```shell
+$ python3 sample.py
 ```
