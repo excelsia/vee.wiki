@@ -43,7 +43,7 @@ OpenJDK 64-Bit Server VM (build 25.181-b13, mixed mode)
 ```
 
 Install Python and PIP in your machine.
-Both Python 2.7 or 3 are supported. In this instruction, we just use Python 3.6 as example.
+Both Python 2.7 and 3 are supported. In this instruction, we just use Python 3.6 as example.
 
 ```shell
 $ sudo apt-get install python3.6
@@ -248,6 +248,9 @@ or
 >>> addr = "AUC63SmgmUNmie784Ld9CRjbecvPg2beShy"
 >>> chain.validate_address(addr)
 True
+>>> addr = "An invalid address"
+>>> chain.validate_address(addr)
+False
 ```
 
 #### Account related statement
