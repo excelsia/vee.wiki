@@ -366,6 +366,7 @@ To exit the Python console, press `Ctrl + D` or type "exit()"
 #### Sample Code
 
 ```python
+import datetime
 import pyvee as pv
 from pyvee import Address
 from pyvee.error import *
@@ -387,10 +388,10 @@ def test_payment():
     # create / restore account
     try:
         # retrieve account by private key
-        private_key = "XXXXXXXXX"
+        private_key = "XXXXXXXXXX"
         my_account = Address(chain=ts_chain, private_key=private_key)
         # create recipient with address
-        recipient_address = "XXXXXXXXXXXXXXXXXX"
+        recipient_address = "XXXXXXXXXXXXXXXXX"
         recipient = Address(chain=ts_chain, address=recipient_address)
     except InvalidParameterException as ex:
         # Handle Invalid Parameter issue here
@@ -403,9 +404,16 @@ def test_payment():
 
     # send payment (100000000 = 1 VEE)
     try:
+        print("========Do payment transaction===========")
         resp = my_account.send_payment(recipient, amount=100000000)
-        print("Do payment transaction")
         print("Payment TX result: {}".format(resp))
+        print("Transaction ID: {}".format(resp['id']))
+        display_time = datetime.datetime.fromtimestamp(resp['timestamp'] // 1000000000)
+        print("Time: {}".format(display_time))
+        print("From: {}".format(my_account.address))
+        print("To: {}".format(resp['recipient']))
+        print("Amount: {}".format(resp['amount']))
+        print("Transaction fee: {}".format(resp['fee']))
     except InvalidParameterException as ex:
         # Handle Invalid Parameter issue here
         print("Invalid Parameter: {}".format(ex))
@@ -429,8 +437,20 @@ def test_payment():
 
     # check payment history
     try:
+        print("========Check payment history===========")
         history = my_account.get_tx_history(10)
         print("Payment history: {}".format(history))
+        for record in history:
+            if resp['recipient'] == my_account.address:
+                print("####### Received #######")
+            else:
+                print("####### Send #######")
+                print("To: {}".format(record['recipient']))
+            print("Transaction ID: {}".format(record['id']))
+            display_time = datetime.datetime.fromtimestamp(resp['timestamp'] // 1000000000)
+            print("Time: {}".format(display_time))
+            print("Amount: {}".format(record['amount']))
+            print("Transaction fee: {}".format(record['fee']))
     except InvalidParameterException as ex:
         # Handle Invalid Parameter issue here
         print("Invalid Parameter: {}".format(ex))
