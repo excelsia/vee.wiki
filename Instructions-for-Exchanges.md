@@ -51,19 +51,65 @@ $ curl "https://bootstrap.pypa.io/get-pip.py" -o "get-pip.py"
 $ python3 get-pip.py
 ```
 
-Install Unzip if your machine do not have this tool.
+Install Scala Build Tool (SBT) if you want to compile vee node project
+
+```shell
+$ echo "deb https://dl.bintray.com/sbt/debian /" | sudo tee -a /etc/apt/sources.list.d/sbt.list
+$ sudo apt-key adv --keyserver hkp://keyserver.ubuntu.com:80 --recv 2EE0EA64E40A89B84B2DF73499E82A75642AC823
+$ sudo apt-get update
+$ sudo apt-get install sbt
+```
+
+Install Unzip and Git if your machine do not have this tool.
 
 ```shell
 $ sudo apt-get install unzip
+$ sudo apt-get install git-core
 ```
 
 ## Start VEE full node
 
-### Step 1: Download
+### Step 1: Prepare
 
-Download the lastest JAR from https://github.com/excelsia/vee/releases
+There is two ways to prepare to node program file. Choose the solution as you want.
 
-Choose **vee-all-[version].jar** and save to your disk.
+#### Download source code and Compile (Method 1)
+
+Download source code from GitHub.
+
+```shell
+$ git clone https://github.com/excelsia/vee.git
+$ cd VEE
+```
+
+Then compile by SBT. If you want to compile TestNet VEE node,
+
+```shell
+# Compile TestNet VEE node
+$ sbt -Dnetwork=testnet packageAll
+```
+
+Or otherwise, if you want to compile MainNet VEE node,
+
+```shell
+# Compile MainNet VEE node
+$ sbt packageAll
+```
+
+The compiled JAR file will be located at **target/vee-all-[version].jar**. Copy to your own path as you want. For example,
+
+```shell
+$ mkdir ../vee-node
+$ cd ../vee-node
+$ cp target/vee-all-*.jar .
+```
+
+
+#### Download compiled file (Method 2)
+
+If you do not want to compile souce code, you could download the lastest JAR from https://github.com/excelsia/vee/releases as well.
+
+Choose **vee-all-[version].jar** and save to your own path as you want.
 
 ### Step 2: Configuration
 
@@ -125,14 +171,14 @@ vee {
 
 	```
 	# For TestNet
-	known-peers = ["18.179.34.202:9923", "13.250.53.12:9922", "18.188.219.229:9922"]
-	# For MainNet
-	known-peers = ["18.221.212.99:9921"] 
+	known-peers = ["18.179.34.202:9923", "13.250.53.12:9923", "18.188.219.229:9923"]
+	# For MainNet (contact us to get more known peers)
+	known-peers = ["18.221.212.99:9921"]
 	```
 
 * The **blockchain.type** should be filled with TESTNET or MAINNET.
 
-* For security reason, it is better to set you own **api-key-hash**. You could chech the hash by this command
+* For security reason, it is better to set you own **api-key-hash**. You could check the hash by this command
 
 	```
 	curl -X POST -d '<your api key>' 'https://wallettestnet.vee.tech/api/utils/hash/secure'
@@ -159,15 +205,10 @@ $ screen -x vee-node
 
 ### Step 1: Prepare
 
-Download vee python library pyvee.zip (download link will be provided later). Put to your own location and then unzip it.
+Download vee python library source code from GitHub. And then install the required library.
 
 ```shell
-$ unzip pyvee.zip -d .
-```
-
-And then install the required library.
-
-```shell
+$ git clone https://github.com/excelsia/pyvee.git
 $ pip3 install -r ./pyvee/requirements.txt
 ```
 
@@ -327,26 +368,86 @@ To exit the Python console, press `Ctrl + D` or type "exit()"
 ```python
 import pyvee as pv
 from pyvee import Address
+from pyvee.error import *
+
+
+def test_payment():
+    # set chain
+    ts_chain = pv.testnet_chain()
+
+    # get block height
+    try:
+        height = ts_chain.height()
+        print("The current block height of the chain: {}".format(height))
+    except NetworkException as ex:
+        # Handle Network issue here
+        print("Failed to get block height: {}".format(ex))
+        return False
+
+    # create / restore account
+    try:
+        # retrieve account by private key
+        private_key = "XXXXXXXXX"
+        my_account = Address(chain=ts_chain, private_key=private_key)
+        # create recipient with address
+        recipient_address = "XXXXXXXXXXXXXXXXXX"
+        recipient = Address(chain=ts_chain, address=recipient_address)
+    except InvalidParameterException as ex:
+        # Handle Invalid Parameter issue here
+        print("Invalid Parameter: {}".format(ex))
+        return False
+    except InvalidAddressException as ex:
+        # Handle Invalid Address issue here
+        print("Invalid Address: {}".format(ex))
+        return False
+
+    # send payment (100000000 = 1 VEE)
+    try:
+        resp = my_account.send_payment(recipient, amount=100000000)
+        print("Do payment transaction")
+        print("Payment TX result: {}".format(resp))
+    except InvalidParameterException as ex:
+        # Handle Invalid Parameter issue here
+        print("Invalid Parameter: {}".format(ex))
+        return False
+    except MissingPrivateKeyException:
+        # Handle Missing Private Key issue here
+        print("No private key for `my_account`")
+        return False
+    except InvalidAddressException as ex:
+        # Handle Invalid Address issue here
+        print("Invalid Address: {}".format(ex))
+        return False
+    except InsufficientBalanceException:
+        # Handle Insufficient Balance issue here
+        print("Insufficient Balance.")
+        return False
+    except NetworkException as ex:
+        # Handle Network issue here
+        print("Failed to get HTTP response: {}".format(ex))
+        return False
+
+    # check payment history
+    try:
+        history = my_account.get_tx_history(10)
+        print("Payment history: {}".format(history))
+    except InvalidParameterException as ex:
+        # Handle Invalid Parameter issue here
+        print("Invalid Parameter: {}".format(ex))
+        return False
+    except MissingAddressException:
+        # Handle Address issue here
+        print("No address for `my_account`")
+        return False
+    except NetworkException as ex:
+        # Handle Network issue here
+        print("Failed to get HTTP response: {}".format(ex))
+        return False
+    return True
+
 
 if __name__ == "__main__":
-	# set chain
-	ts_chain = pv.testnet_chain()
-	# get block height
-	height = ts_chain.height()
-	print("The current block height of the chain: {}".format(height))
-	# retrieve account by private key
-	private_key = "XXXXXXXXX"
-	my_address = Address(chain=ts_chain, private_key=private_key)
-	# create recipient with address
-	recipient_address = "XXXXXXXXXXXXXXXXXX"
-	recipient = Address(chain=ts_chain, address=recipient_address)
-	# send payment (100000000 = 1 VEE)
-	resp = my_address.send_payment(recipient, amount=100000000)
-	print("Do payment transaction")
-	print("Payment TX result: {}".format(resp))
-	# check payment history
-	history = my_address.get_tx_history(10)
-	print("Payment history: {}".format(history))
+    test_payment()
 ```
 
 To run it, save above python script to your disk, for example, "sample.py". Finally, execute the command
