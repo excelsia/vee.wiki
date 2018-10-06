@@ -231,6 +231,7 @@ First of all, import pyvee package and Address class
 >>> import pyvee as pv
 >>> from pyvee import Address
 >>> from pyvee import Wrapper
+>>> import date time
 ```
 
 Previously, we start VEE at your own server. So we could create chain as this:
@@ -279,8 +280,38 @@ or
 
 ```python
 >>> tx_id = "EBuXG2y5yLa8j9QUaXK535sU7xUjokVuCkmgwFKAjJw6"
->>> chain.tx(tx_id)
+>>> resp = chain.tx(tx_id)
+>>> resp
 {u'status': u'Success', u'fee': 10000000, u'timestamp': 1536230749375858944, u'feeCharged': 10000000, u'feeScale': 100, u'height': 143985, u'amount': 100000000, u'attachment': u'', u'type': 2, u'proofs': [{u'publicKey': u'CbUPwcCJaMqYSjZGXy4LrkTfV2ncP27Chqyd2QKXfJxn', u'proofType': u'Curve25519', u'signature': u'64cyK8CdgaaNh199VghmrUieCF7XVQmiV5EmpwJaHRZ9mWbMBs87saPCrvrdWELBn9sqLpiJ5KicqBQMM77jYvpr'}], u'recipient': u'ATt6P4vSpBvBTHdV5V9PJEHMFp4msJ1fkkX', u'id': u'EBuXG2y5yLa8j9QUaXK535sU7xUjokVuCkmgwFKAjJw6'}
+```
+
+To show the transaction time from response,
+
+```shell
+>>> display_time = datetime.datetime.fromtimestamp(resp['timestamp'] // 1000000000)
+>>> print("Time: {}".format(display_time))
+Time: 2018-09-06 18:45:49
+```
+
+To show the recipient from response,
+
+```shell
+>>> print("To: {}".format(resp['recipient']))
+ATt6P4vSpBvBTHdV5V9PJEHMFp4msJ1fkkX
+```
+
+To show the amount from response,
+
+```shell
+>>> print("Amount: {}".format(resp['amount']))
+Amount: 100000000
+```
+
+To show the transaction fee from response,
+
+```shell
+>>> print("Transaction fee: {}".format(resp['fee']))
+Transaction fee: 10000000
 ```
     
 * Validate an address of the chain:
@@ -344,8 +375,38 @@ For security cosideration, the private key will not be shown in geranal account 
 >>> recipient_address = "AU18gPQDnhG3PqmdzLjUyRTM3t8bbffGPo8"
 >>> recipient = Address(chain=chain, address=recipient_address)
 >>> # send payment (100000000 = 1 VEE)
->>> my_address.send_payment(recipient, amount=100000000)
+>>> resp = my_address.send_payment(recipient, amount=100000000)
+>>> resp
 {u'fee': 10000000, u'timestamp': 1538059747188733952, u'feeScale': 100, u'amount': 100000000, u'attachment': u'', u'type': 2, u'proofs': [{u'publicKey': u'B2Khd89jtnpuzGdnyGRcnKycZMBCo6PsotFcWWi1wMDV', u'proofType': u'Curve25519', u'signature': u'4ZR6FW68YbwPUnxt18hx4df7Nrdx5th3YruHR672JGw3U4simXgXGSNvxodDV8q7H4cm4XwZCkGDF9ic1aPiExMh'}], u'recipient': u'AU18gPQDnhG3PqmdzLjUyRTM3t8bbffGPo8', u'id': u'ABgT8xs3EtR9spKopMdSmsdCE5pZRoZEqdnKX3nmD9fv'}
+```
+
+To show the transaction time from response,
+
+```shell
+>>> display_time = datetime.datetime.fromtimestamp(resp['timestamp'] // 1000000000)
+>>> print("Time: {}".format(display_time))
+Time: 2018-09-27 22:49:07
+```
+
+To show the recipient from response,
+
+```shell
+>>> print("To: {}".format(resp['recipient']))
+AU18gPQDnhG3PqmdzLjUyRTM3t8bbffGPo8
+```
+
+To show the amount from response,
+
+```shell
+>>> print("Amount: {}".format(resp['amount']))
+Amount: 100000000
+```
+
+To show the transaction fee from response,
+
+```shell
+>>> print("Transaction fee: {}".format(resp['fee']))
+Transaction fee: 10000000
 ```
 
 * Get transation history
