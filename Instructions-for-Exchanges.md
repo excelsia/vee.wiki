@@ -231,7 +231,8 @@ First of all, import pyvee package and Account class
 >>> import pyvee as pv
 >>> from pyvee import Account
 >>> from pyvee import Wrapper
->>> import date time
+>>> import datetime
+>>> import base58
 ```
 
 Previously, we start VEE at your own server. So we could create chain as this:
