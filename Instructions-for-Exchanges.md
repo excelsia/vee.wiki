@@ -225,11 +225,11 @@ Type "help", "copyright", "credits" or "license" for more information.
 >>> 
 ```
 
-First of all, import pyvee package and Address class
+First of all, import pyvee package and Account class
 
 ```python
 >>> import pyvee as pv
->>> from pyvee import Address
+>>> from pyvee import Account
 >>> from pyvee import Wrapper
 >>> import date time
 ```
@@ -293,6 +293,15 @@ To show the transaction time from response,
 Time: 2018-09-06 18:45:49
 ```
 
+The sender address is hidden in public key in proofs. To show the sender from response,
+
+```shell
+>>> sender_public_key = base58.b58decode(resp['proofs'][0]['publicKey'])
+>>> sender_address = ts_chain.public_key_to_address(sender_public_key)
+>>> print("From: {}".format(sender_address))
+AU6GsBinGPqW8zUuvmjgwpBNLfyyTU3p83Q
+```
+
 To show the recipient from response,
 
 ```shell
@@ -330,7 +339,7 @@ False
 * Create new account
 
 ```python
->>> my_account = Address(chain=chain)
+>>> my_account = Account(chain=chain)
 ```
 
 * Get account information
@@ -365,7 +374,7 @@ For security cosideration, the private key will not be shown in geranal account 
 
 ```python
 >>> pk = "28XHDwLzKaXRLspTBuxqurrah6apEfbJGh6Nnt914u2T"
->>> restore_account = Address(chain=chain, private_key=pk)
+>>> restore_account = Account(chain=chain, private_key=pk)
 ```
 
 * Send payment transaction
@@ -373,9 +382,9 @@ For security cosideration, the private key will not be shown in geranal account 
 ```python
 >>> # For example, the address of recipient is "AU18gPQDnhG3PqmdzLjUyRTM3t8bbffGPo8"
 >>> recipient_address = "AU18gPQDnhG3PqmdzLjUyRTM3t8bbffGPo8"
->>> recipient = Address(chain=chain, address=recipient_address)
+>>> recipient = Account(chain=chain, address=recipient_address)
 >>> # send payment (100000000 = 1 VEE)
->>> resp = my_address.send_payment(recipient, amount=100000000)
+>>> resp = my_account.send_payment(recipient, amount=100000000)
 >>> resp
 {u'fee': 10000000, u'timestamp': 1538059747188733952, u'feeScale': 100, u'amount': 100000000, u'attachment': u'', u'type': 2, u'proofs': [{u'publicKey': u'B2Khd89jtnpuzGdnyGRcnKycZMBCo6PsotFcWWi1wMDV', u'proofType': u'Curve25519', u'signature': u'4ZR6FW68YbwPUnxt18hx4df7Nrdx5th3YruHR672JGw3U4simXgXGSNvxodDV8q7H4cm4XwZCkGDF9ic1aPiExMh'}], u'recipient': u'AU18gPQDnhG3PqmdzLjUyRTM3t8bbffGPo8', u'id': u'ABgT8xs3EtR9spKopMdSmsdCE5pZRoZEqdnKX3nmD9fv'}
 ```
@@ -386,6 +395,15 @@ To show the transaction time from response,
 >>> display_time = datetime.datetime.fromtimestamp(resp['timestamp'] // 1000000000)
 >>> print("Time: {}".format(display_time))
 Time: 2018-09-27 22:49:07
+```
+
+The sender address is hidden in public key in proofs. To show the sender from response,
+
+```shell
+>>> sender_public_key = base58.b58decode(resp['proofs'][0]['publicKey'])
+>>> sender_address = ts_chain.public_key_to_address(sender_public_key)
+>>> print("From: {}".format(sender_address))
+ATt6P4vSpBvBTHdV5V9PJEHMFp4msJ1fkkX
 ```
 
 To show the recipient from response,
@@ -415,7 +433,7 @@ Transaction fee: 10000000
 >>> # For example, we get last 10 transations and show payment transations only:
 >>> limit = 10
 >>> tx_filter = pv.setting.PAYMENT_TX_TYPE
->>> my_address.get_tx_history(limit, tx_filter)
+>>> my_account.get_tx_history(limit, tx_filter)
 [{u'status': u'Success', u'fee': 10000000, u'timestamp': 1538059747188733952, u'feeCharged': 10000000, u'feeScale': 100, u'amount': 100000000, u'attachment': u'', u'type': 2, u'proofs': [{u'publicKey': u'B2Khd89jtnpuzGdnyGRcnKycZMBCo6PsotFcWWi1wMDV', u'proofType': u'Curve25519', u'signature': u'4ZR6FW68YbwPUnxt18hx4df7Nrdx5th3YruHR672JGw3U4simXgXGSNvxodDV8q7H4cm4XwZCkGDF9ic1aPiExMh'}], u'recipient': u'AU18gPQDnhG3PqmdzLjUyRTM3t8bbffGPo8', u'id': u'ABgT8xs3EtR9spKopMdSmsdCE5pZRoZEqdnKX3nmD9fv'}, {u'status': u'Success', u'fee': 10000000, u'timestamp': 1536663958559000000, u'feeCharged': 10000000, u'feeScale': 100, u'amount': 210000000000000, u'attachment': u'', u'type': 2, u'proofs': [{u'publicKey': u'B2Khd89jtnpuzGdnyGRcnKycZMBCo6PsotFcWWi1wMDV', u'proofType': u'Curve25519', u'signature': u'4VkfFztUQUPBTcKWBLrwcPfSgtHnAuHYYyWSMfVAu2Z1WZyWE2i5VPBghCkJCJCacqHjALKHr8qRGD9PW6WTBZU'}], u'recipient': u'AU7nJLcT1mThXGTT1KDkoAtfPzc82Sgay1V', u'id': u'Mv2WZyurYtKAMhdFazvPZy2Nt8NapmHuwvAR8KKrbog'}]
 ```
 
@@ -427,9 +445,10 @@ To exit the Python console, press `Ctrl + D` or type "exit()"
 #### Sample Code
 
 ```python
+import base58
 import datetime
 import pyvee as pv
-from pyvee import Address
+from pyvee import Account
 from pyvee.error import *
 
 
@@ -450,10 +469,10 @@ def test_payment():
     try:
         # retrieve account by private key
         private_key = "XXXXXXXXXX"
-        my_account = Address(chain=ts_chain, private_key=private_key)
+        my_account = Account(chain=ts_chain, private_key=private_key)
         # create recipient with address
         recipient_address = "XXXXXXXXXXXXXXXXX"
-        recipient = Address(chain=ts_chain, address=recipient_address)
+        recipient = Account(chain=ts_chain, address=recipient_address)
     except InvalidParameterException as ex:
         # Handle Invalid Parameter issue here
         print("Invalid Parameter: {}".format(ex))
@@ -471,7 +490,9 @@ def test_payment():
         print("Transaction ID: {}".format(resp['id']))
         display_time = datetime.datetime.fromtimestamp(resp['timestamp'] // 1000000000)
         print("Time: {}".format(display_time))
-        print("From: {}".format(my_account.address))
+        sender_public_key = base58.b58decode(resp['proofs'][0]['publicKey'])
+        sender_address = ts_chain.public_key_to_address(sender_public_key)
+        print("From: {}".format(sender_address))
         print("To: {}".format(resp['recipient']))
         print("Amount: {}".format(resp['amount']))
         print("Transaction fee: {}".format(resp['fee']))
@@ -502,11 +523,15 @@ def test_payment():
         history = my_account.get_tx_history(10)
         print("Payment history: {}".format(history))
         for record in history:
-            if resp['recipient'] == my_account.address:
-                print("####### Received #######")
-            else:
+            sender_public_key = base58.b58decode(resp['proofs'][0]['publicKey'])
+            sender_address = ts_chain.public_key_to_address(sender_public_key)
+            if sender_address == my_account.address:
                 print("####### Send #######")
-                print("To: {}".format(record['recipient']))
+
+            else:
+                print("####### Received #######")
+            print("From: {}".format(sender_address))
+            print("To: {}".format(record['recipient']))
             print("Transaction ID: {}".format(record['id']))
             display_time = datetime.datetime.fromtimestamp(resp['timestamp'] // 1000000000)
             print("Time: {}".format(display_time))
