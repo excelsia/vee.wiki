@@ -1,5 +1,7 @@
-# How to use VEE-Client
+# How to use VEE-Wallet
 [[如何使用VEE钱包客户端]]
+
+Use VEE Wallet: [http://wallet.vee.tech](http://wallet.vee.tech)
 
 ## 1. Introduction
 
