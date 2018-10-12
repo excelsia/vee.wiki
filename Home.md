@@ -20,7 +20,7 @@
 
 ## VEE Client
 * [VEE Wallet](https://github.com/excelsia/vee-wallet-gui)
-* [How to Use VEE Wallet (English)](https://github.com/excelsia/vee/wiki/How-to-use-VEE-Client)
+* [How to Use VEE Wallet (English)](https://github.com/excelsia/vee/wiki/How-to-use-VEE-Wallet)
 * [如何使用VEE钱包客户端 (中文)](https://github.com/excelsia/vee/wiki/%E5%A6%82%E4%BD%95%E4%BD%BF%E7%94%A8VEE%E9%92%B1%E5%8C%85%E5%AE%A2%E6%88%B7%E7%AB%AF)
 
 ## Mobile Applications
