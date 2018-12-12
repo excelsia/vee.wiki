@@ -201,9 +201,9 @@ Security warning: Every full node provides RESTful API for interaction with chai
 You could use the following method to call APIs.
 
 
-### Use Python Client (Method 1)
+### Use Python SDK (Method 1)
 
-If you use python client, we strongly suggest you use [pyvee](https://github.com/excelsia/pyvee) project to do integration. The pyvee specification is [here](https://github.com/excelsia/pyvee/wiki).
+If you use python to do integration, we strongly suggest you use [pyvee](https://github.com/excelsia/pyvee) project. The pyvee specification is [here](https://github.com/excelsia/pyvee/wiki).
 
 ### Use Swagger (Method 2)
 
